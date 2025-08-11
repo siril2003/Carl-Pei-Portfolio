@@ -1,0 +1,246 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Exo 2", sans-serif;
+    font-family: "Bitcount Single", system-ui;
+}
+
+body {
+  background: radial-gradient(circle,  #434343, #000000);
+}
+
+header{
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+h2{
+    font-weight: 500;
+    margin: 10px;
+    margin-left: 15px;
+    color: aliceblue;
+}
+
+.navbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: auto;
+  height: 50px;
+  padding: 10px;
+  background-color: #000000c0;
+}
+
+ul li{
+  list-style: none;
+  display: inline-block;
+  padding: 20px;
+}
+
+ul li a{
+  color: aliceblue;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: larger;
+}
+
+ul li a:hover{
+  color: rgba(255, 0, 0, 0.808);
+}
+
+.main{
+  align-items: center;
+}
+
+.img{
+  width: 45%;
+  height: 60%px;
+  margin-left: 425px;
+}
+
+
+
+.overlay-text {
+  position: absolute;
+  top: 79%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgba(255, 255, 255, 0.721);
+  font-weight: bold;
+  font-size: 80px ;
+  font-family: "Exo 2", sans-serif;
+}
+.overlay-text1 {
+  position: absolute;
+  top: 88%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgba(255, 255, 255, 0.721);
+  font-weight: light;
+  font-size: 38px ;
+  font-family: "Exo 2", sans-serif;
+}
+.overlay-text2 {
+  position: absolute;
+  top: 93%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgba(255, 255, 255, 0.721);
+  font-weight: light;
+  font-size: 30px ;
+  font-family: "Exo 2", sans-serif;
+}
+
+.abt{
+  background-color: #434343;
+  font-family: "Exo 2", sans-serif;
+  text-align: center;
+  border-radius: 40px;
+  margin-left: 30px;
+  margin-right: 30px;
+  color: aliceblue;
+}
+  
+.p1{
+   font-family: "Exo 2", sans-serif;
+   font-size: 20px;
+   text-align: center0;
+   margin: 8px;
+   margin-left: 20px; 
+   margin-right: 20px;
+}
+
+/* vertical line */
+
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+  padding: 40px 20px;
+  border-left: 3px solid #ffffff33;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 40px;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -10px;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background-color: #00ff99;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.timeline-date {
+  color: #aaa;
+  font-size: 0.9;
+  margin-bottom: 5px;
+  font-family: "Exo 2", sans-serif;
+}
+
+.timeline-content h3 {
+  margin: 0;
+  font-size: 1.4;
+  color: white;
+  font-family: "Exo 2", sans-serif;
+}
+
+.timeline-content p {
+  margin: 5px 0 0;
+  color: #ccc;
+  font-size: 1;
+  line-height: 1.4;
+  font-family: "Exo 2", sans-serif;
+}
+
+.comp{
+  background-color: #434343;
+  font-family: "Exo 2", sans-serif;
+  text-align: center;
+  border-radius: 40px;
+  margin-left: 30px;
+  margin-right: 30px;
+  color: aliceblue;
+  margin-top: 15px;
+  margin-top: 10px;
+}
+
+.comp h1{
+  margin-top: 10px;
+  padding: 15px;
+  font-family: "Exo 2", sans-serif;
+}
+
+.comp ul li{
+  margin-bottom: 10px;
+  font-size: 25px;
+  font-family: "Exo 2", sans-serif;
+  font-size: bolder;
+  text-decoration: underline;
+}
+
+.p2{
+   font-family: "Exo 2", sans-serif;
+   font-size: 20px;
+   text-align: center0;
+   margin: 8px;
+   margin-left: 20px; 
+   margin-right: 20px;
+}
+
+.connect {
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-radius: 12px;
+  margin-top: 40px;
+}
+
+.connect h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.social-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.social-links li a {
+  color: #00ffe7;
+  text-decoration: none;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.social-links li a:hover {
+  color: #ff66cc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#about{
+  padding-top: 60px;
+}
+
+#time{
+  padding-top: 60px;
+}
+
+#companies{
+  padding-top: 60px;
+}
+
